@@ -686,7 +686,7 @@ Unit tests use an **in-memory SQLite database** created via `test-utils.ts`, so 
 
 ## License
 
-MIT
+MIT. See [LICENSE](LICENSE).
 
 ---
 
